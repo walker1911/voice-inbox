@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="340" viewBox="0 0 1120 340" role="img" aria-labelledby="t d">
+  <title id="t">WaveType · Speak. Type. Flow.</title>
+  <desc id="d">A jade waveform and dark editorial wordmark for the WaveType AI voice input project.</desc>
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#111C21"/><stop offset="1" stop-color="#0A1117"/></linearGradient>
+    <linearGradient id="jade" x1="0" y1="1" x2="1" y2="0"><stop stop-color="#00786B"/><stop offset=".5" stop-color="#34D7B0"/><stop offset="1" stop-color="#C9FFCF"/></linearGradient>
+    <linearGradient id="low" x2="1" y2="0"><stop stop-color="#163B36"/><stop offset="1" stop-color="#12302F"/></linearGradient>
+    <radialGradient id="light"><stop stop-color="#27CF9F" stop-opacity=".18"/><stop offset="1" stop-color="#27CF9F" stop-opacity="0"/></radialGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#6C9B92" stroke-opacity=".055"/></pattern>
+  </defs>
+  <rect width="1120" height="340" rx="24" fill="url(#bg)"/>
+  <rect width="1120" height="340" rx="24" fill="url(#grid)"/>
+  <ellipse cx="859" cy="155" rx="290" ry="220" fill="url(#light)"/>
+  <text x="48" y="49" fill="#6FE9C3" font-family="Segoe UI,Arial,sans-serif" font-size="14" font-weight="600" letter-spacing="4">NATIVE VOICE INPUT / WINDOWS</text>
+  <text x="47" y="133" fill="#F4FAF8" font-family="Segoe UI,Arial,sans-serif" font-size="78" font-weight="650" letter-spacing="-3">Wave<tspan fill="#5CE2B8">Type</tspan></text>
+  <text x="52" y="184" fill="#D8E8E4" font-family="Segoe UI,Arial,sans-serif" font-size="27" font-weight="400">Speak. Type. Flow.</text>
+  <text x="52" y="221" fill="#93A9A6" font-family="Segoe UI,Arial,sans-serif" font-size="18">Your voice, directly at your cursor.</text>
+  <rect x="52" y="260" width="132" height="34" rx="17" fill="#173D35"/><text x="118" y="282" text-anchor="middle" fill="#89EACB" font-family="Segoe UI,Arial,sans-serif" font-size="14" font-weight="600">LOCAL AI</text>
+  <rect x="195" y="260" width="122" height="34" rx="17" fill="#24333A"/><text x="256" y="282" text-anchor="middle" fill="#CBDCD9" font-family="Segoe UI,Arial,sans-serif" font-size="14" font-weight="600">RUST UI</text>
+  <rect x="328" y="260" width="151" height="34" rx="17" fill="#24333A"/><text x="403.5" y="282" text-anchor="middle" fill="#CBDCD9" font-family="Segoe UI,Arial,sans-serif" font-size="14" font-weight="600">IPHONE + PC</text>
+  <rect x="719" y="48" width="340" height="244" rx="31" fill="#111F22" stroke="#29443F"/>
+  <path d="M747 173H1031" stroke="#526F68" stroke-opacity=".3" stroke-dasharray="3 7"/>
+  <path d="M747 174C771 174 779 168 795 152C813 131 821 99 836 106C855 115 861 239 883 240C904 241 911 69 934 75C954 80 957 211 978 213C1000 215 1004 162 1029 174" fill="none" stroke="#163E35" stroke-width="26" stroke-linecap="round"/>
+  <path d="M747 170C771 170 779 164 795 148C813 127 821 95 836 102C855 111 861 235 883 236C904 237 911 65 934 71C954 76 957 207 978 209C1000 211 1004 158 1029 170" fill="none" stroke="url(#jade)" stroke-width="13" stroke-linecap="round"/>
+  <path d="M747 166C771 166 779 160 795 144C813 123 821 91 836 98C855 107 861 231 883 232C904 233 911 61 934 67C954 72 957 203 978 205C1000 207 1004 154 1029 166" fill="none" stroke="#C1FBE5" stroke-width="2" stroke-linecap="round" opacity=".65"/>
+  <circle cx="746" cy="263" r="4" fill="#4AD7AC"/><text x="759" y="268" fill="#79BFA9" font-family="Segoe UI,Arial,sans-serif" font-size="12" letter-spacing="2">VOICE → TEXT</text>
+</svg>
