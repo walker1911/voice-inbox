@@ -1,6 +1,8 @@
 <div align="center">
 
-<img src="wavetype-banner.svg" alt="WaveType — Speak. Type. Flow." width="100%" />
+<img src="wavetype-banner.svg" alt="WaveType — Speak. Type. Flow." width="100%" /><img src="wavetype-logo.svg" width="112" height="112" alt="WaveType 正式翡翠青 Logo" />
+
+
 
 # WaveType · 本地 AI 语音输入法
 
